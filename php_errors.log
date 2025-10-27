@@ -1,0 +1,95 @@
+[26-Oct-2025 14:11:48 UTC] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'pinball_user'@'localhost' (using password: YES)
+[26-Oct-2025 14:11:48 UTC] Application initialization failed: System maintenance in progress. Please try again later.
+[26-Oct-2025 14:30:25 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 11
+[26-Oct-2025 14:30:25 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 12
+[26-Oct-2025 14:30:25 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 13
+[26-Oct-2025 14:30:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\testing\includes\security-headers.php on line 26
+[26-Oct-2025 14:30:25 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:30:25 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:30:34 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 11
+[26-Oct-2025 14:30:34 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 12
+[26-Oct-2025 14:30:34 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 13
+[26-Oct-2025 14:30:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\testing\includes\security-headers.php on line 26
+[26-Oct-2025 14:30:34 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:30:34 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:30:46 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 11
+[26-Oct-2025 14:30:46 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 12
+[26-Oct-2025 14:30:46 UTC] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\testing\includes\security-headers.php on line 13
+[26-Oct-2025 14:30:46 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\testing\includes\security-headers.php on line 26
+[26-Oct-2025 14:30:46 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:30:46 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:35 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:37:35 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:35 UTC] Error loading machines: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:41 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:37:41 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:44 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:37:44 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:45 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:37:45 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
+[26-Oct-2025 14:37:46 UTC] Database query error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist | SQL: SELECT l.*, 
+                       GROUP_CONCAT(DISTINCT m.name) as machine_names,
+                       COUNT(DISTINCT lm.machine_id) as machine_count
+                FROM locations l
+                LEFT JOIN location_machines lm ON l.id = lm.location_id AND lm.is_working = 1
+                LEFT JOIN machines m ON lm.machine_id = m.id
+                WHERE l.is_active = 1
+                GROUP BY l.id 
+                ORDER BY l.name
+[26-Oct-2025 14:37:46 UTC] Error loading locations: Database error occurred: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pinball_finder.location_machines' doesn't exist
